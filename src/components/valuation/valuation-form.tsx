@@ -1,7 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
-import { useEffect } from 'react';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getValuation } from '@/app/valuation/actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -37,7 +37,7 @@ function SubmitButton() {
 }
 
 export default function ValuationForm() {
-  const [state, formAction] = useFormState(getValuation, initialState);
+  const [state, formAction] = useActionState(getValuation, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
