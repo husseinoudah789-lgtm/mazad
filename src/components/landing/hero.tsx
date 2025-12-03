@@ -18,7 +18,7 @@ export default function Hero() {
           data-ai-hint={heroImage.imageHint}
         />
       )}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/50 to-black/20"></div>
+      <div className="absolute inset-0 bg-black/70"></div>
       <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
         <div className="container">
           <h2 className="text-4xl font-bold leading-tight md:text-6xl">
@@ -27,7 +27,7 @@ export default function Hero() {
           <p className="mt-4 max-w-2xl mx-auto text-lg text-white/80 md:text-xl">
             شارك في المزادات، اعرض منتجاتك، واحصل على أفضل الأسعار بسهولة وأمان.
           </p>
-          <Button asChild size="lg" className="mt-8 font-bold text-lg py-7 px-10">
+          <Button asChild size="lg" className="mt-8 font-bold text-lg py-7 px-10 rounded-full">
             <Link href="/valuation">ابدأ الآن مع أداة التسعير</Link>
           </Button>
         </div>
